@@ -1,0 +1,10 @@
+.idea/
+tools/flutter-3.44.5/
+digital_wardrobe/android/.gradle/
+digital_wardrobe/android/app/build/
+digital_wardrobe/android/build/
+digital_wardrobe/.dart_tool/
+digital_wardrobe/build/
+digital_wardrobe/.flutter-plugins
+digital_wardrobe/.flutter-plugins-dependencies
+*.iml

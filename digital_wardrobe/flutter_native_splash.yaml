@@ -1,0 +1,11 @@
+flutter_native_splash:
+  color: "#6C5CE7"
+  # Uncomment and add your logo image when ready:
+  # image: assets/logo/app_logo.png
+  android: true
+  ios: true
+  web: false
+
+  android_12:
+    color: "#6C5CE7"
+    # image: assets/logo/app_logo.png
